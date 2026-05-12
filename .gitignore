@@ -1,0 +1,15 @@
+# Ignore the following patterns for git:
+
+build/
+*.orig
+tm_*.txt
+tm_*.cpp
+tc_*.txt
+__pycache__/
+mon_description.py
+mon_description.txt
+*.ctu-info
+*.dump
+*.old
+*.cpp_
+*.noburst
